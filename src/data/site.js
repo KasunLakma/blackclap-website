@@ -1,35 +1,40 @@
+import settings from './settings.json';
+
+// WhatsApp අංකය 0764275614 ලෙස ලිව්වත් 94764275614 බවට ඉබේම හරවනවා
+const whatsappNumber = (n = '') => {
+  const digits = String(n).replace(/\D/g, '');
+  return digits.startsWith('0') ? `94${digits.slice(1)}` : digits;
+};
+
 export const site = {
-    name: 'BLACKCLAP',
-    subtitle: 'FILM & THEATRE PRODUCTIONS',
-    fullName: 'BLACKCLAP Film & Theatre Productions',
-    location: 'Kurunegala, Sri Lanka',
-    established: 2020,
+  name: 'BLACKCLAP',
+  subtitle: 'FILM & THEATRE PRODUCTIONS',
+  fullName: 'BLACKCLAP Film & Theatre Productions',
+  location: 'Kurunegala, Sri Lanka',
+  established: 2020,
 
-    // Contact තොරතුරු. ඩිරෙක්ටර් දුන්නාම පුරවන්න.
-    // හිස් නම් (''), ඒ කොටස Contact page එකේ පෙන්වන්නේ නැහැ.
-    email: 'yasirusandaruwanweerasinghe@gmail.com',
-    phone: '+94 76 427 5614',
-    whatsapp: '94764275614', // රට කේතය සමග, + නැතුව, මුල 0 නැතුව
-    address: 'Algama Junction, Mahapitiya, Pothuhera, Sri Lanka',
+  // Contact තොරතුරු admin panel එකෙන් (Site Content → Contact & Social Links) වෙනස් කරන්න පුළුවන්
+  email: settings.email || '',
+  phone: settings.phone || '',
+  whatsapp: whatsappNumber(settings.whatsapp),
+  address: settings.address || '',
 
-    // Web3Forms access key (පියවර 5 බලන්න)
-    web3formsKey: 'YOUR_ACCESS_KEY_HERE',
+  // Web3Forms access key. දැනටමත් ඔයාගේ key එක දාලා තිබුණා නම් ඒක මෙතනට දාන්න
+  web3formsKey: 'YOUR_ACCESS_KEY_HERE',
 
-    nav: [
-        { name: 'Home', href: '/' },
-        { name: 'About', href: '/about', also: ['/history', '/services', '/founder'] },
-        { name: 'Productions', href: '/theatre' },
-        { name: 'Film & Creative', href: '/films' },
-        { name: 'Awards', href: '/awards' },
-        { name: 'Our Team', href: '/team' },
-        { name: 'Contact', href: '/contact' },
-    ],
+  nav: [
+    { name: 'Home', href: '/' },
+    { name: 'About', href: '/about', also: ['/history', '/services', '/founder'] },
+    { name: 'Productions', href: '/theatre' },
+    { name: 'Film & Creative', href: '/films' },
+    { name: 'Awards', href: '/awards' },
+    { name: 'Our Team', href: '/team' },
+    { name: 'Contact', href: '/contact' },
+  ],
 
-    // Links ලැබුනාම '#' වෙනුවට සැබෑ link දාන්න
-    socials: [
-        { name: 'YouTube', icon: 'simple-icons:youtube', href: 'https://youtube.com/@blackclapentertainment5890' },
-        { name: 'Instagram', icon: 'simple-icons:instagram', href: '' },
-        { name: 'Facebook', icon: 'simple-icons:facebook', href: 'https://www.facebook.com/share/1LuStkibJD/' },
-        { name: 'Vimeo', icon: 'simple-icons:vimeo', href: '' },
-    ],
+  socials: (settings.socials || []).map((s) => ({
+    name: s.name,
+    icon: `simple-icons:${String(s.name).toLowerCase()}`,
+    href: s.href || '',
+  })),
 };

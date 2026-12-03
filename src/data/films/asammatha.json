@@ -1,0 +1,32 @@
+{
+  "title": "ASAMMATHA",
+  "year": 2020,
+  "category": "Short Film",
+  "tagline": "",
+  "featured": false,
+  "poster": "",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "note": "",
+  "crew": [
+    {
+      "role": "Director",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Editor",
+      "name": "Pragathi Sarartha Vithanage"
+    },
+    {
+      "role": "Cinematography",
+      "name": "Shehan Malith Dhananjaya"
+    }
+  ],
+  "cast": [
+    "Gimani Rupasinghe",
+    "Imesh Madushan"
+  ],
+  "specialThanks": [],
+  "awards": []
+}

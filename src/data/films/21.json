@@ -1,0 +1,33 @@
+{
+  "title": "21",
+  "year": 2021,
+  "category": "Short Film",
+  "tagline": "",
+  "featured": false,
+  "poster": "",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "note": "",
+  "crew": [
+    {
+      "role": "Writer & Director",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Cinematography & Editor",
+      "name": "Pragathi Sarartha Vithanage"
+    },
+    {
+      "role": "Production Crew",
+      "name": "Shehan Malith, Mohan Perera, Themiya Dilhara"
+    }
+  ],
+  "cast": [
+    "Yasiru Sandaruwan Weerasinghe",
+    "Gimani Rupasinghe",
+    "Dehemi Sanjana"
+  ],
+  "specialThanks": [],
+  "awards": []
+}

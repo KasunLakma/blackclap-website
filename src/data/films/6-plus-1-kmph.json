@@ -1,0 +1,98 @@
+{
+  "title": "6 + (1) kmph",
+  "year": 2024,
+  "category": "Short Film",
+  "tagline": "Inspired by a True Story",
+  "featured": true,
+  "poster": "/images/posters/6-plus-1-kmph.jpg",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "note": "One of the company's most significant short film productions. The film has also been used as an educational reference by film educators when teaching filmmaking and cinema to students.",
+  "crew": [
+    {
+      "role": "Director, Screenwriter, Editor & Director of Photography",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Assistant Director",
+      "name": "Sanjeewa Wewal Rala"
+    },
+    {
+      "role": "Production Manager",
+      "name": "Iresh Madusanka"
+    },
+    {
+      "role": "Production & Art Assistant",
+      "name": "Christy Damiyan"
+    },
+    {
+      "role": "Camera & Art Assistant",
+      "name": "Lasitha Dilshan"
+    },
+    {
+      "role": "Costume & Makeup Assistant",
+      "name": "Hiru WickramaArachchi"
+    },
+    {
+      "role": "Art Director / Makeup & Costume Designer",
+      "name": "Shashi Donpawulu"
+    }
+  ],
+  "cast": [
+    "Hiru WickramaArachchi",
+    "Christy Damiyan",
+    "Iresh Madusanka",
+    "Shashi Donpawulu",
+    "Sanjeewa Wewal Rala",
+    "Lasitha Dilshan"
+  ],
+  "specialThanks": [
+    "Dinesh Nalaka",
+    "Kasun Wadumestri",
+    "Asanka Maduranga Udaya Kumara",
+    "Daya Priyanthika",
+    "D.P.A. Sumanadasa",
+    "Oshan Dinanjaya",
+    "Rohana Sri Ranasinghe",
+    "Mayuri Kodikara"
+  ],
+  "awards": [
+    {
+      "title": "Best Short Film",
+      "festival": "Onscreen 25 Short Film Festival",
+      "year": 2025,
+      "type": "win"
+    },
+    {
+      "title": "Best Director",
+      "festival": "Onscreen 25 Short Film Festival",
+      "year": 2025,
+      "type": "win"
+    },
+    {
+      "title": "Best Screenwriter",
+      "festival": "Onscreen 25 Short Film Festival",
+      "year": 2025,
+      "type": "win"
+    },
+    {
+      "title": "Finalist",
+      "festival": "Agenda 14 Short Film Festival",
+      "year": 2025,
+      "type": "finalist"
+    },
+    {
+      "title": "Finalist",
+      "festival": "Third Act Short Film Festival",
+      "year": 2026,
+      "type": "finalist"
+    },
+    {
+      "title": "Screening",
+      "festival": "Out of the Frame Short Film Festival",
+      "year": 2026,
+      "type": "screening"
+    }
+  ]
+}

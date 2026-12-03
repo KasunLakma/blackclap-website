@@ -1,0 +1,49 @@
+{
+  "title": "PATILOMA",
+  "year": 2022,
+  "category": "Short Film",
+  "tagline": "",
+  "featured": false,
+  "poster": "/images/posters/patiloma.jpg",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "note": "",
+  "crew": [
+    {
+      "role": "Director, Editor & Cinematographer",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Writer",
+      "name": "Shashi Donpawulu"
+    },
+    {
+      "role": "Assistant Director",
+      "name": "Shashith Harshana"
+    },
+    {
+      "role": "Production Manager",
+      "name": "Dinith Ranushka"
+    }
+  ],
+  "cast": [
+    "Hiru Wickramaarachchi",
+    "Dilmi Fonseka"
+  ],
+  "specialThanks": [],
+  "awards": [
+    {
+      "title": "Best Film",
+      "festival": "Feel Free 2.0 Short Film Competition (University of Colombo)",
+      "year": 2023,
+      "type": "win"
+    },
+    {
+      "title": "Best Film Nomination",
+      "festival": "Abhimani Queer Film Festival",
+      "year": 2023,
+      "type": "nomination"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "I AM A JOURNALIST",
+  "year": 2022,
+  "category": "Short Film",
+  "tagline": "",
+  "featured": false,
+  "poster": "",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "note": "This film was shot at the Galle Face protest site during Sri Lanka's Aragalaya movement, capturing a period of significant social and political change in the country.",
+  "crew": [
+    {
+      "role": "Director",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Writer",
+      "name": "Shashi Donpawulu"
+    },
+    {
+      "role": "Art Director",
+      "name": "Kasun Jayasanka"
+    }
+  ],
+  "cast": [
+    "Isura Sanjeewa",
+    "Christy Burnad"
+  ],
+  "specialThanks": [],
+  "awards": []
+}

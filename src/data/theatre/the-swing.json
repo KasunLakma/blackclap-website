@@ -1,0 +1,57 @@
+{
+  "title": "THE SWING",
+  "year": 2026,
+  "category": "English Physical Play / Monodrama",
+  "tagline": "A Journey Beyond Limits",
+  "featured": true,
+  "poster": "/images/posters/the-swing.jpg",
+  "synopsis": "",
+  "video": "",
+  "gallery": [
+    "/images/the-swing-05.jpg",
+    "/images/the-swing-09.jpg",
+    "/images/the-swing-04.jpg",
+    "/images/the-swing-08.jpg",
+    "/images/the-swing-01.jpg",
+    "/images/the-swing-07.jpg",
+    "/images/the-swing-06.jpg",
+    "/images/the-swing-02.jpg",
+    "/images/the-swing-03.jpg",
+    "/images/the-swing-10.jpg"
+  ],
+  "duration": "Adaptable from 15 to 42 minutes",
+  "note": "An English-language physical theatre production exploring themes through movement, performance and theatrical storytelling.",
+  "crew": [
+    {
+      "role": "Writer",
+      "name": "Shashi Donpawulu"
+    },
+    {
+      "role": "Director",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    }
+  ],
+  "cast": [
+    "Madara Peries"
+  ],
+  "awards": [
+    {
+      "title": "Best Director",
+      "festival": "Colombo International Theatre Festival",
+      "year": 2026,
+      "type": "win"
+    },
+    {
+      "title": "Best Actress",
+      "festival": "Colombo International Theatre Festival",
+      "year": 2026,
+      "type": "win"
+    },
+    {
+      "title": "Festival Participation",
+      "festival": "National Youth Theatre Festival",
+      "year": 2026,
+      "type": "participation"
+    }
+  ]
+}

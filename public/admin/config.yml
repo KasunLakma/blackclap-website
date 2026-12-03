@@ -1,0 +1,250 @@
+backend:
+  name: github
+  repo: KasunLakma/blackclap-website
+  branch: main
+  # OAuth Worker එක deploy කරාට පස්සේ ඒකේ URL එක මෙතනට දාන්න (පියවර ආ-2 බලන්න)
+  base_url: https://sveltia-cms-auth.kasunlakmal20487ks1.workers.dev
+
+# localhost එකේදී පමණක් වැඩ කරනවා (login නැතුව test කරන්න). Live සයිට් එකට බලපාන්නේ නැහැ.
+local_backend: true
+
+site_url: https://blackclap-website.kasunlakmal20487ks1.workers.dev
+display_url: https://blackclap-website.kasunlakmal20487ks1.workers.dev
+
+media_folder: public/images
+public_folder: /images
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  # ------------------------------------------------------------ FILMS
+  - name: films
+    label: Films
+    label_singular: Film
+    folder: src/data/films
+    extension: json
+    format: json
+    create: true
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: ["title", "year"]
+    editor:
+      preview: false
+    fields:
+      - { label: Title, name: title, widget: string, hint: "English letters only. The web address is made from this title." }
+      - { label: Year, name: year, widget: number, value_type: int, min: 2000, max: 2100 }
+      - { label: Category, name: category, widget: string, default: "Short Film" }
+      - { label: Tagline, name: tagline, widget: string, required: false }
+      - { label: "Featured film (shown at the top of the Films page)", name: featured, widget: boolean, default: false, required: false }
+      - { label: Poster, name: poster, widget: image, required: false }
+      - { label: Synopsis, name: synopsis, widget: text, required: false }
+      - { label: "Video link (YouTube or Vimeo)", name: video, widget: string, required: false, hint: "Paste the full YouTube or Vimeo link" }
+      - { label: Note, name: note, widget: text, required: false }
+      - label: Production Photos
+        name: gallery
+        widget: list
+        required: false
+        field: { label: Photo, name: photo, widget: image }
+      - label: Creative Team
+        name: crew
+        widget: list
+        required: false
+        summary: "{{fields.name}} — {{fields.role}}"
+        fields:
+          - { label: Role, name: role, widget: string }
+          - { label: Name, name: name, widget: string }
+      - label: Cast
+        name: cast
+        widget: list
+        required: false
+        field: { label: Name, name: name, widget: string }
+      - label: Special Thanks
+        name: specialThanks
+        widget: list
+        required: false
+        field: { label: Name, name: name, widget: string }
+      - label: Awards & Festival Selections
+        name: awards
+        widget: list
+        required: false
+        summary: "{{fields.title}} — {{fields.festival}}"
+        fields:
+          - { label: "Award / Result", name: title, widget: string, hint: "e.g. Best Director, Finalist, Official Selection" }
+          - { label: Festival, name: festival, widget: string }
+          - { label: Year, name: year, widget: number, value_type: int, required: false }
+          - label: Type
+            name: type
+            widget: select
+            options:
+              - { label: "Winner (award won)", value: win }
+              - { label: Finalist, value: finalist }
+              - { label: Nominee, value: nomination }
+              - { label: Screening, value: screening }
+              - { label: "Selected (round)", value: round }
+              - { label: Participant, value: participation }
+
+  # ------------------------------------------------------------ THEATRE
+  - name: theatre
+    label: Theatre Productions
+    label_singular: Production
+    folder: src/data/theatre
+    extension: json
+    format: json
+    create: true
+    identifier_field: title
+    summary: "{{title}} · {{year}}"
+    sortable_fields: ["title", "year"]
+    editor:
+      preview: false
+    fields:
+      - { label: Title, name: title, widget: string, hint: "English letters only. The web address is made from this title." }
+      - { label: Year, name: year, widget: number, value_type: int, min: 2000, max: 2100 }
+      - { label: Category, name: category, widget: string, default: "Stage Drama" }
+      - { label: Tagline, name: tagline, widget: string, required: false }
+      - { label: "Featured production (shown at the top of the Theatre page)", name: featured, widget: boolean, default: false, required: false }
+      - { label: Duration, name: duration, widget: string, required: false }
+      - { label: Poster, name: poster, widget: image, required: false }
+      - { label: Synopsis, name: synopsis, widget: text, required: false }
+      - { label: "Video link (YouTube or Vimeo)", name: video, widget: string, required: false }
+      - { label: Note, name: note, widget: text, required: false }
+      - label: Production Photos
+        name: gallery
+        widget: list
+        required: false
+        field: { label: Photo, name: photo, widget: image }
+      - label: Creative Team
+        name: crew
+        widget: list
+        required: false
+        summary: "{{fields.name}} — {{fields.role}}"
+        fields:
+          - { label: Role, name: role, widget: string }
+          - { label: Name, name: name, widget: string }
+      - label: Cast
+        name: cast
+        widget: list
+        required: false
+        field: { label: Name, name: name, widget: string }
+      - label: Awards & Festival Selections
+        name: awards
+        widget: list
+        required: false
+        summary: "{{fields.title}} — {{fields.festival}}"
+        fields:
+          - { label: "Award / Result", name: title, widget: string }
+          - { label: Festival, name: festival, widget: string }
+          - { label: Year, name: year, widget: number, value_type: int, required: false }
+          - label: Type
+            name: type
+            widget: select
+            options:
+              - { label: "Winner (award won)", value: win }
+              - { label: Finalist, value: finalist }
+              - { label: Nominee, value: nomination }
+              - { label: Screening, value: screening }
+              - { label: "Selected (round)", value: round }
+              - { label: Participant, value: participation }
+
+  # ------------------------------------------------------------ NEWS
+  - name: news
+    label: News
+    label_singular: News Post
+    folder: src/data/news
+    extension: json
+    format: json
+    create: true
+    identifier_field: title
+    summary: "{{title}} · {{date}}"
+    editor:
+      preview: false
+    fields:
+      - { label: Title, name: title, widget: string, hint: "English letters only. The web address is made from this title." }
+      - { label: Date, name: date, widget: string, hint: "Write a year (2026) or a full date (2026-12-05)" }
+      - label: Category
+        name: category
+        widget: select
+        options: ["Film", "Theatre", "Awards", "Announcement"]
+      - { label: Image, name: image, widget: image, required: false }
+      - { label: "Short summary (shown on the News page)", name: summary, widget: text }
+      - label: Article text
+        name: body
+        widget: list
+        summary: "{{fields.paragraph}}"
+        field: { label: Paragraph, name: paragraph, widget: text }
+      - { label: "Link to a film or play page (optional)", name: link, widget: string, required: false, hint: "Example: /theatre/the-swing" }
+
+  # ------------------------------------------------------------ SITE CONTENT
+  - name: site
+    label: Site Content
+    editor:
+      preview: false
+    files:
+      - label: Contact & Social Links
+        name: settings
+        file: src/data/settings.json
+        format: json
+        fields:
+          - { label: Email, name: email, widget: string, required: false }
+          - { label: Phone, name: phone, widget: string, required: false }
+          - { label: "WhatsApp number", name: whatsapp, widget: string, required: false, hint: "Example: 0764275614" }
+          - { label: Address, name: address, widget: string, required: false }
+          - label: Social Media
+            name: socials
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - label: Platform
+                name: name
+                widget: select
+                options: ["YouTube", "Instagram", "Facebook", "Vimeo", "TikTok", "X", "LinkedIn"]
+              - { label: "Link (leave empty to hide)", name: href, widget: string, required: false }
+
+      - label: Company Pages (About, History, Services, Founder, Team)
+        name: company
+        file: src/data/company.json
+        format: json
+        fields:
+          - label: About text
+            name: about
+            widget: list
+            summary: "{{fields.paragraph}}"
+            field: { label: Paragraph, name: paragraph, widget: text }
+          - { label: Vision, name: vision, widget: text, required: false }
+          - { label: Mission, name: mission, widget: text, required: false }
+          - label: Company History
+            name: history
+            widget: list
+            summary: "{{fields.year}} — {{fields.title}}"
+            fields:
+              - { label: "Year / Period", name: year, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+          - label: Services
+            name: services
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: "Short description", name: text, widget: text }
+          - label: Founder
+            name: founder
+            widget: object
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: "Title line", name: title, widget: string }
+              - { label: Photo, name: photo, widget: image, required: false }
+              - label: Biography
+                name: bio
+                widget: list
+                field: { label: Paragraph, name: paragraph, widget: text }
+          - label: Team Members
+            name: team
+            widget: list
+            summary: "{{fields.name}} — {{fields.role}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Photo, name: photo, widget: image, required: false }
+              - { label: "Short bio", name: bio, widget: text, required: false }

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import news from '../../data/news.json';
+import { allNews as news, formatDate } from '../../data/content.js';
 
 export function getStaticPaths() {
   return news.map((post) => ({
@@ -17,7 +17,7 @@ const { post } = Astro.props;
     <header class="head">
       <div class="container narrow">
         <a href="/news" class="back">← All News</a>
-        <p class="meta">{post.category} · {post.date}</p>
+        <p class="meta">{post.category} · {formatDate(post.date)}</p>
         <h1>{post.title}</h1>
       </div>
     </header>

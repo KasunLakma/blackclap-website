@@ -1,0 +1,34 @@
+{
+  "title": "THE BRIDE",
+  "year": 2021,
+  "category": "Sinhala Monodrama",
+  "tagline": "",
+  "featured": false,
+  "poster": "/images/posters/the-bride.jpg",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "duration": "",
+  "note": "BLACKCLAP's first theatrical production, which marked the beginning of the company's theatre journey. The Colombo Mono Drama Festival 2021 was identified by the company as Sri Lanka's first mono drama festival.",
+  "crew": [
+    {
+      "role": "Director",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Playwright",
+      "name": "Shashi Donpawulu"
+    }
+  ],
+  "cast": [
+    "Dilmi Fonseka"
+  ],
+  "awards": [
+    {
+      "title": "Finalist",
+      "festival": "Colombo Mono Drama Festival",
+      "year": 2021,
+      "type": "finalist"
+    }
+  ]
+}

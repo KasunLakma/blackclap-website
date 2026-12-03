@@ -1,0 +1,57 @@
+{
+  "title": "SOME MAGAMAYO",
+  "year": 2025,
+  "category": "Sinhala Stage Drama",
+  "tagline": "",
+  "featured": false,
+  "poster": "",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "duration": "",
+  "note": "",
+  "crew": [
+    {
+      "role": "Director / Playwright",
+      "name": "Shashi Donpawulu"
+    },
+    {
+      "role": "Set Designer / Stage Manager",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Lighting",
+      "name": "Bhagya Ravishanka"
+    },
+    {
+      "role": "Music",
+      "name": "Shavinda Lakshan, Navinda Lakshan"
+    },
+    {
+      "role": "Costume Design",
+      "name": "Shashi Donpawulu"
+    },
+    {
+      "role": "Backstage",
+      "name": "Esadi Inupama"
+    }
+  ],
+  "cast": [
+    "Shashi Donpawulu",
+    "Anjana Premawardana"
+  ],
+  "awards": [
+    {
+      "title": "Second Round",
+      "festival": "Youth Drama Festival",
+      "year": null,
+      "type": "round"
+    },
+    {
+      "title": "Second Round",
+      "festival": "State Drama Festival",
+      "year": null,
+      "type": "round"
+    }
+  ]
+}

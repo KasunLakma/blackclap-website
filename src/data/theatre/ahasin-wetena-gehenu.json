@@ -1,0 +1,46 @@
+{
+  "title": "AHASIN WETENA GEHENU",
+  "year": 2023,
+  "category": "Sinhala Stage Drama",
+  "tagline": "",
+  "featured": false,
+  "poster": "",
+  "synopsis": "",
+  "video": "",
+  "gallery": [],
+  "duration": "",
+  "note": "",
+  "crew": [
+    {
+      "role": "Director",
+      "name": "Yasiru Sandaruwan Weerasinghe"
+    },
+    {
+      "role": "Playwright",
+      "name": "Shashi Donpawulu"
+    },
+    {
+      "role": "Music",
+      "name": "Shavinda Lakshan, Navinda Lakshan"
+    }
+  ],
+  "cast": [
+    "Isura Sanjeewa",
+    "Shashi Donpawulu",
+    "Nishshanka Rajapaksha"
+  ],
+  "awards": [
+    {
+      "title": "Second Round",
+      "festival": "Youth Drama Festival",
+      "year": null,
+      "type": "round"
+    },
+    {
+      "title": "Second Round",
+      "festival": "State Drama Festival",
+      "year": null,
+      "type": "round"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
-import news from '../../data/news.json';
+import { allNews as news, formatDate } from '../../data/content.js';
 ---
 
 <BaseLayout
@@ -25,7 +25,7 @@ import news from '../../data/news.json';
               {n.image ? <img src={n.image} alt={n.title} loading="lazy" /> : <span>{n.category}</span>}
             </div>
             <div class="body">
-              <p class="meta">{n.category} · {n.date}</p>
+              <p class="meta">{n.category} · {formatDate(n.date)}</p>
               <h2>{n.title}</h2>
               <p class="sum">{n.summary}</p>
               <span class="more">Read more →</span>
