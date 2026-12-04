@@ -48,10 +48,58 @@
       "type": "win"
     },
     {
-      "title": "Festival Participation",
-      "festival": "National Youth Theatre Festival",
+      "title": "Best Short Drama - Second Place",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
       "year": 2026,
-      "type": "participation"
+      "type": "win"
+    },
+    {
+      "title": "Best Script - Third Place",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "win"
+    },
+    {
+      "title": "Best Lighting - First Place",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "win"
+    },
+    {
+      "title": "Best Actress - Special Jury Award",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "win"
+    },
+    {
+      "title": "Best Director",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "nomination"
+    },
+    {
+      "title": "Best Choreography",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "nomination"
+    },
+    {
+      "title": "Best Stage Management",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "nomination"
+    },
+    {
+      "title": "Best Music",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "nomination"
+    },
+    {
+      "title": "Best Set Design",
+      "festival": "National Youth Theatre Festival (English Short Drama Category)",
+      "year": 2026,
+      "type": "nomination"
     }
   ]
 }
