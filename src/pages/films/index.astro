@@ -3,8 +3,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import { allFilms, featuredFilm } from '../../data/content.js';
+import { winsText } from '../../data/awards.js';
 
 const years = [...new Set(allFilms.map((f) => f.year))];
+const winText = winsText(featuredFilm);
 ---
 
 <BaseLayout
@@ -24,7 +26,7 @@ const years = [...new Set(allFilms.map((f) => f.year))];
           <span class="eyebrow">Featured Film</span>
           <h2>{featuredFilm.title}</h2>
           <p class="tag">{featuredFilm.tagline}</p>
-          <p class="note">Best Short Film · Best Director · Best Screenwriter — Onscreen 25 Short Film Festival 2025</p>
+          {winText && <p class="note">{winText}</p>}
           <a href={`/films/${featuredFilm.slug}`} class="btn">View Film <span>→</span></a>
         </div>
 

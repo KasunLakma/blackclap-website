@@ -5,13 +5,17 @@ import ProjectCard from "../../components/ProjectCard.astro";
 import Photo from "../../components/Photo.astro";
 import { home } from "../../data/home.js";
 import { allTheatre, featuredPlay } from "../../data/content.js";
+import { winsText } from "../../data/awards.js";
 
 const years = [...new Set(allTheatre.map((p) => p.year))];
 
-const wins = (featuredPlay?.awards || []).filter((a) => a.type === "win");
-const winText = wins.length
-    ? `${wins.map((w) => w.title).join(" · ")} — ${wins[0].festival} ${wins[0].year}`
-    : "";
+const winText = winsText(featuredPlay);
+
+// Home page එකේ "featured" ඡායාරූපය The Swing එකටම අදාළයි. වෙන play එකක් featured කළොත් ඒකේම ඡායාරූපයක් පාවිච්චි කරනවා
+const bannerImage =
+    featuredPlay && home.featured.href.endsWith(`/${featuredPlay.slug}`)
+        ? home.featured.image
+        : featuredPlay?.gallery?.[0] || "";
 ---
 
 <BaseLayout
@@ -27,7 +31,7 @@ const winText = wins.length
     {featuredPlay && (
         <section class="featured">
             <Photo
-                src={home.featured.image}
+                src={bannerImage}
                 position={home.featured.position}
                 alt={featuredPlay.title}
                 shade="linear-gradient(90deg, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 55%, transparent 100%)"
