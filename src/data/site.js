@@ -20,7 +20,7 @@ export const site = {
   address: settings.address || '',
 
   // Web3Forms access key. දැනටමත් ඔයාගේ key එක දාලා තිබුණා නම් ඒක මෙතනට දාන්න
-  web3formsKey: 'YOUR_ACCESS_KEY_HERE',
+  web3formsKey: '58a562c2-7e4f-4ab8-9844-621a5255e57f',
 
   nav: [
     { name: 'Home', href: '/' },
