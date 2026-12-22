@@ -27,7 +27,7 @@ export const home = {
             title: 'Awards & Festivals',
             text: 'Our journey worldwide.',
             href: '/awards',
-            image: '/images/awards-tile.jpg',
+            image: '/images/awards-tile-team.jpg',
             position: 'center',
         },
         {
