@@ -27,8 +27,8 @@ export const home = {
             title: 'Awards & Festivals',
             text: 'Our journey worldwide.',
             href: '/awards',
-            image: '/images/the-swing-05.jpg',
-            position: '50% 60%',
+            image: '/images/awards-tile.jpg',
+            position: 'center',
         },
         {
             title: 'Our Team',
